@@ -9,7 +9,6 @@ hl.on("hyprland.start", function()
     -- The bar and launcher.
     hl.exec_cmd("/home/mac/driftshell/target/release/driftshell")
     hl.exec_cmd("/home/mac/driftshell/target/release/wallpaper")
-    hl.exec_cmd("mako")
     hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
     -- Give the first workspace a usable shell. Later sessions start empty.
     hl.exec_cmd("sh /usr/share/underlay/desktop/hyprland/first-terminal")
@@ -55,6 +54,32 @@ hl.config({
     },
 
     dwindle = { preserve_split = true },
+
+    -- The tab bar on grouped windows: rounded pills like the bar's buttons.
+    group = {
+        col = {
+            border_active   = "rgba(35b4f0cc)",
+            border_inactive = "rgba(ffffff12)",
+        },
+        groupbar = {
+            font_family          = "JetBrains Mono",
+            font_size            = 13,
+            height               = 24,
+            text_color           = "rgba(11111bff)",
+            text_color_inactive  = "rgba(a6adc8ff)",
+            font_weight_active   = "bold",
+            gradients            = true,
+            gradient_rounding    = 10,
+            indicator_height     = 0,
+            gaps_in              = 4,
+            gaps_out             = 4,
+            keep_upper_gap       = false,
+            col = {
+                active   = "rgba(89b4faff)",
+                inactive = "rgba(181825e6)",
+            },
+        },
+    },
 
     misc = {
         force_default_wallpaper  = 0,

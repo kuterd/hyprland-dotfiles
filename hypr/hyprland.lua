@@ -107,6 +107,8 @@ local mod = "SUPER"
 -- Sway-style keybindings
 hl.bind(mod .. " + Return",    hl.dsp.exec_cmd(terminal))
 hl.bind(mod .. " + D",         hl.dsp.exec_cmd(menu))
+-- Window switcher: keep Super held and tap Tab, then let go.
+hl.bind(mod .. " + Tab",       hl.dsp.exec_cmd(menu .. " --windows"))
 hl.bind(mod .. " + SHIFT + Q", hl.dsp.window.close())
 hl.bind(mod .. " + F",         hl.dsp.window.fullscreen())
 hl.bind(mod .. " + SHIFT + C", hl.dsp.exec_cmd("hyprctl reload"))

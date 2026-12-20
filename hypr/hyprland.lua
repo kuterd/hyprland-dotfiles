@@ -1,6 +1,6 @@
 hl.monitor({ output = "", mode = "preferred", position = "auto", scale = "auto" })
 
-local terminal = "terminator"
+local terminal = "kitty"
 local menu     = "/home/mac/driftshell/target/release/driftshell launcher"
 local files    = "nautilus"
 local browser  = "chromium"

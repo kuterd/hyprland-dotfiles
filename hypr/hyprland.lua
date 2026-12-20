@@ -153,6 +153,7 @@ hl.bind(mod .. " + E", function()
 end)
 hl.bind(mod .. " + B", hl.dsp.layout("preselect r"))
 hl.bind(mod .. " + V", hl.dsp.layout("preselect d"))
+hl.bind(mod .. " + SHIFT + V", hl.dsp.exec_cmd(menu .. " --clipboard"))
 
 -- Left/right walk through tabs first, then leave the group at either end
 local function focus(dir)

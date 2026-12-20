@@ -1,0 +1,28 @@
+// Floating pill bar. Nothing in the middle: on the Mac's own display
+// that is where the notch is.
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 4,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 8,
+    "modules-left": ["custom/apps", "custom/terminal", "hyprland/workspaces", "hyprland/window"],
+    "modules-right": ["custom/sysinfo", "network", "wireplumber", "battery", "clock"],
+    "custom/apps": { "format": "Apps", "on-click": "fuzzel", "tooltip-format": "Open the launcher · Super + D" },
+    "custom/sysinfo": { "format": "\uf2db", "on-click": "~/.config/waybar/sysinfo.sh", "tooltip-format": "System info" },
+    "custom/terminal": { "format": "\uf120", "on-click": "terminator", "tooltip-format": "Open a terminal · Super + Return" },
+    "hyprland/workspaces": { "format": "{id}" },
+    "hyprland/window": { "max-length": 24 },
+    "clock": { "format": "{:%a %e %b  ·  %H:%M}", "tooltip": false },
+    "battery": {
+        "states": { "warning": 30, "critical": 15 },
+        "format": "{icon}  {capacity}%",
+        "format-icons": ["\uf244", "\uf243", "\uf242", "\uf241", "\uf240"],
+        "format-charging": "\uf0e7  {capacity}%",
+        "tooltip": false
+    },
+    "wireplumber": { "format": "{icon}  {volume}%", "format-icons": ["\uf026", "\uf027", "\uf028"], "format-muted": "\uf6a9  muted", "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle" },
+    "network": { "format-ethernet": "\uf796  online", "format-wifi": "\uf1eb  online", "format-disconnected": "\uf127  offline", "tooltip-format": "{ipaddr}" }
+}

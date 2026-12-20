@@ -1,0 +1,30 @@
+[global_config]
+  title_transmit_fg_color = "#11111b"
+  title_transmit_bg_color = "#89b4fa"
+  title_receive_fg_color = "#11111b"
+  title_receive_bg_color = "#cba6f7"
+  title_inactive_fg_color = "#a6adc8"
+  title_inactive_bg_color = "#181825"
+  title_use_system_font = False
+  title_font = JetBrains Mono Semi-Bold 10
+  handle_size = 4
+[keybindings]
+[profiles]
+  [[default]]
+    background_color = "#11111b"
+    background_darkness = 0.8
+    background_type = transparent
+    font = JetBrains Mono 11
+    foreground_color = "#cdd6f4"
+    scrollbar_position = hidden
+    palette = "#45475a:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#cba6f7:#94e2d5:#bac2de:#585b70:#f38ba8:#a6e3a1:#f9e2af:#89b4fa:#cba6f7:#94e2d5:#cdd6f4"
+    use_system_font = False
+[layouts]
+  [[default]]
+    [[[window0]]]
+      type = Window
+      parent = ""
+    [[[child1]]]
+      type = Terminal
+      parent = window0
+[plugins]

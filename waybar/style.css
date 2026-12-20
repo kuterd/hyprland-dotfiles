@@ -1,0 +1,89 @@
+* {
+    font-family: "JetBrains Mono", "Font Awesome 7 Free", "Noto Sans Symbols 2", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    min-height: 0;
+}
+
+/* The bar itself is invisible; only the pills show. */
+window#waybar {
+    background: transparent;
+    color: #cdd6f4;
+}
+
+#custom-apps,
+#custom-terminal,
+#custom-sysinfo,
+#workspaces,
+#window,
+#network,
+#wireplumber,
+#battery,
+#clock {
+    background: rgba(24, 24, 37, 0.90);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    padding: 0 14px;
+    margin: 2px 0;
+}
+
+#custom-apps {
+    background-image: none;
+    background: #89b4fa;
+    color: #11111b;
+    font-weight: 800;
+}
+#custom-terminal { color: #a6e3a1; }
+#custom-sysinfo { color: #cba6f7; }
+
+#workspaces { padding: 0 4px; }
+#workspaces button {
+    min-width: 18px;
+    padding: 0 4px;
+    margin: 3px 2px;
+    border-radius: 999px;
+    color: #7f849c;
+    background: transparent;
+    box-shadow: none;
+    text-shadow: none;
+    transition: all 0.25s ease;
+}
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.10);
+    color: #cdd6f4;
+}
+#workspaces button.active {
+    min-width: 34px;
+    background: #89b4fa;
+    color: #11111b;
+}
+#workspaces button.urgent { background: #f38ba8; color: #11111b; }
+
+#window { color: #a6adc8; }
+window#waybar.empty #window {
+    background: transparent;
+    border-color: transparent;
+}
+
+#network { color: #94e2d5; }
+#network.disconnected { color: #f38ba8; }
+#wireplumber { color: #f9e2af; }
+#wireplumber.muted { color: #6c7086; }
+#battery { color: #a6e3a1; }
+#battery.warning { color: #fab387; }
+#battery.critical:not(.charging) { background: #f38ba8; color: #11111b; }
+#clock { color: #b4befe; }
+
+#custom-terminal:hover,
+#custom-sysinfo:hover,
+#network:hover,
+#wireplumber:hover { background: #313244; }
+#custom-apps:hover { background: #b4d0fb; }
+
+tooltip {
+    background: #181825;
+    border: 1px solid #89b4fa;
+    border-radius: 12px;
+}
+tooltip label { color: #cdd6f4; }

@@ -97,6 +97,9 @@ hl.animation({ leaf = "windows",    enabled = true, speed = 4, bezier = "settle"
 hl.animation({ leaf = "fade",       enabled = true, speed = 4, bezier = "settle" })
 hl.animation({ leaf = "workspaces", enabled = true, speed = 3, bezier = "settle", style = "slide" })
 
+-- The bar's menus appear at once; the fade made them feel slow.
+hl.layer_rule({ match = { namespace = "^launcher$" }, no_anim = true })
+
 hl.gesture({ fingers = 3, direction = "horizontal", action = "workspace" })
 
 local mod = "SUPER"
